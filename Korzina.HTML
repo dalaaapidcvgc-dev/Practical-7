@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative workshop: Корзина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="hat-icon">🎓</span> Creative workshop:
+            <br>
+            Ваш магазин для уникальных идей!
+        </div>
+        <nav class="top-nav">
+            <a href="index.html">Главная</a>
+            <a href="Katalog.HTML">Каталог</a>
+            <a href="Tovar.HTML">Товары</a>
+            <a href="Korzina.HTML">Корзина</a>
+        </nav>
+    </header>
+
+    <main class="basket-page">
+        
+        <aside class="catalog-menu">
+            <input type="text" placeholder="Поиск" class="search-input">
+            
+            <div class="search-icons">
+                 <span class="search-icon">🔍</span>
+                 <span class="search-icon">🔔</span>
+                 <span class="search-icon">🛒</span>
+            </div>
+
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-red">Скидки месяца</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-red">Новинки</label></a>
+            
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Товары для рисования</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Книги</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Искусственные цветы</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Бантики</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Картины для вышивания</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Пряжа</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Фетр</label></a>
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Фатин разных цветов</label></a>
+            
+            <a href="Tovar.HTML" class="menu-link"><label class="menu-label btn-orange">Все</label></a>
+        </aside>
+
+        <section class="basket-content">
+            <h2>Корзина</h2>
+
+            <div class="basket-items">
+                
+                <div class="basket-item">
+                    <div class="item-details">
+                        <img src="photo_2025-11-13_15-35-00.jpg" alt="Пряжа Бехорка" class="item-image">
+                        <div class="item-info">
+                            <h4>Пряжа "Бехорка"</h4>
+                            <p>Набор из 3 шт.</p>
+                            <p class="price">550₽</p>
+                        </div>
+                    </div>
+                    <div class="item-actions">
+                        <a href="#" class="action-link">Изменить</a>
+                        <div class="quantity-control">
+                            <span class="control-btn minus">-</span>
+                            <input type="number" value="1" min="1" class="item-quantity">
+                            <span class="control-btn plus">+</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="basket-item">
+                    <div class="item-details">
+                        <img src="photo_2025-11-13_15-48-12.jpg" alt="Краска акварель" class="item-image">
+                        <div class="item-info">
+                            <h4>Краска акварель</h4>
+                            <p class="price">220₽</p>
+                        </div>
+                    </div>
+                    <div class="item-actions">
+                        <a href="#" class="action-link">Изменить</a>
+                        <div class="quantity-control">
+                            <span class="control-btn minus">-</span>
+                            <input type="number" value="1" min="1" class="item-quantity">
+                            <span class="control-btn plus">+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="add-to-order">
+                <h3>Добавить к заказу?</h3>
+                <div class="related-products-basket">
+                    
+                    <div class="related-card-basket">
+                        <div class="card-image-box">
+                            <img src="photo_2025-11-13_15-36-26.jpg" alt="Спицы для вязания">
+                        </div>
+                        <p class="price">1 000₽</p>
+                        <button class="btn btn-yellow add-to-cart">Спицы для вязания</button>
+                    </div>
+
+                    <div class="related-card-basket">
+                        <div class="card-image-box">
+                            <img src="photo_2025-11-13_15-36-08.jpg" alt="Набор для вязания">
+                        </div>
+                        <p class="price">3 000₽</p>
+                        <button class="btn btn-yellow add-to-cart">Набор для вязания</button>
+                    </div>
+
+                    <div class="total-and-pay">
+                        <p>Всего: <span class="total-amount">770 ₽</span></p>
+                        <button class="btn btn-yellow">Оплатить</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="client-data-form">
+                <h3>Введите данные</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Имя:</label>
+                        <input type="text" id="name" name="name" class="input-field">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="phone" class="input-field">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Адрес:</label>
+                        <input type="text" id="address" name="address" class="input-field">
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Дата:</label>
+                        <input type="date" id="date" name="date" class="input-field">
+                    </div>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="map-container">
+            <img src="photo_2025-11-13_14-41-51.jpg" alt="Карта Казани">
+        </div>
+        <footer>
+    <span class="hat-icon">🎓</span> Creative workshop
+    <p><strong>Адрес:</strong> Казань, ул. Побежимова 47а</p>
+    <p>
+        <strong>Телефон:</strong> 
+        <a href="tel:+79393071243" class="contact-link">89393059956</a>
+    </p>
+    <p>
+        <strong>Email:</strong> 
+        <a href="mailto:creative@gmail.com" class="contact-link">dalaaapidcvgc@gmail.com</a>
+    </p>
+    <p>
+        <strong>Tg:</strong> 
+        <a href="https://t.me/creative" target="_blank" class="contact-link">@creative</a>
+    </p>
+</div>
+</footer>
+    </footer>
+
+</body>
+</html>
